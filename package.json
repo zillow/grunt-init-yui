@@ -26,7 +26,7 @@
   "readmeFilename": "README.md",
   "dependencies": {
     "grunt-init": "git://github.com/evocateur/grunt-init.git#yui",
-    "nopt": "~2.1.1"
+    "nopt": "~2.2.1"
   },
   "devDependencies": {
     "should": "~1.2.2",
